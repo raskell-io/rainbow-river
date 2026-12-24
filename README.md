@@ -1,8 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/wordmark-dark.png">
-    <img src="assets/brand/wordmark-light.png" alt="Rainbow River" width="420">
-  </picture>
+  <a href="https://rainbowriver.raskell.io">
+    <img src=".github/assets/banner.png" alt="Rainbow River, a fishing game: Fish a quiet river in your browser." width="100%">
+  </a>
 </p>
 
 <p align="center"><b>A fishing game inspired by <i>The Legend of the River King</i>.</b></p>
